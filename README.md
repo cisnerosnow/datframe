@@ -2,19 +2,20 @@
 
 **Made by @cisnerosnow**
 
-Una aplicación GUI profesional para extraer frames de videos en cualquier momento específico.
+Una aplicación GUI para extraer frames de videos en cualquier momento específico.
 
 ---
 
 ## Características
 
-- **Interfaz gráfica moderna y elegante** con diseño oscuro
-- **Preview del video en tiempo real** con reproducción
-- **Barra deslizadora** para navegar por el video frame por frame
-- **Botón de play/pause** para reproducción del video
-- **Información detallada**: tiempo actual, frames, duración total
-- **Extracción de frames** en formato PNG o JPG
-- **Soporte múltiples formatos**: MP4, AVI, MOV, MKV, FLV, WMV
+- Interfaz gráfica con diseño oscuro
+- Preview del video en tiempo real con reproducción
+- Barra deslizadora para navegar frame por frame
+- Botón de play/pause para reproducción del video
+- Información detallada: tiempo actual, frames, duración total
+- Extracción de frames en formato PNG o JPG
+- Soporte múltiples formatos: MP4, AVI, MOV, MKV, FLV, WMV
+- Atajos de teclado: `←` `→` para frames, `Espacio` play/pause, `Ctrl+S` guardar, `Ctrl+O` abrir
 
 ---
 
@@ -49,54 +50,29 @@ build_exe.bat
 
 ### 1. Seleccionar un video
 
-- Haz clic en el botón **"📁 Seleccionar Video"**
-- Navega hasta tu video y selecciónalo
+- Haz clic en **"Seleccionar Video"** o presiona `Ctrl+O`
 - El video se cargará y mostrará el primer frame
 
 ### 2. Navegar por el video
 
-**Usando el slider:**
 - Arrastra la barra deslizadora para moverte por el video
-- Puedes ir frame por frame o saltar a cualquier momento
-
-**Usando el botón de play:**
-- Haz clic en **▶** para reproducir el video
-- Haz clic en **⏸** para pausar
-- La barra se moverá automáticamente mientras se reproduce
+- Usa `←` `→` para ir frame por frame
+- Presiona `Espacio` o el botón **▶** para reproducir/pausar
 
 ### 3. Extraer un frame
 
 1. Navega hasta el momento exacto que deseas capturar
-2. Haz clic en **"💾 Extraer Frame"**
+2. Haz clic en **"Extraer Frame"** o presiona `Ctrl+S`
 3. Elige dónde guardar el archivo
 4. El frame se guardará en alta calidad
 
 ---
 
-## Información en pantalla
-
-La aplicación muestra:
-
-- **Nombre del archivo** en la parte superior
-- **Tiempo actual / Tiempo total** en formato HH:MM:SS
-- **Frame actual / Total de frames**
-- **Preview del video** escalado para ajustarse a la ventana
-
----
-
 ## Formatos soportados
 
-### Entrada (videos):
-- MP4
-- AVI
-- MOV
-- MKV
-- FLV
-- WMV
+**Entrada (videos):** MP4, AVI, MOV, MKV, FLV, WMV
 
-### Salida (imágenes):
-- PNG (recomendado para calidad)
-- JPG/JPEG
+**Salida (imágenes):** PNG, JPG/JPEG
 
 ---
 
@@ -136,8 +112,6 @@ La aplicación muestra:
 ## Créditos
 
 **Desarrollado por @cisnerosnow**
-
-Basado en el script original de extracción de último frame de videos.
 
 ---
 
