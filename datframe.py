@@ -2,9 +2,19 @@ import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 import cv2
 import os
+import sys
 from pathlib import Path
 from PIL import Image, ImageTk
 import threading
+
+
+def resource_path(relative_path):
+    """Devuelve la ruta al recurso, funciona en desarrollo y en .exe compilado."""
+    try:
+        base_path = sys._MEIPASS
+    except AttributeError:
+        base_path = os.path.abspath(".")
+    return os.path.join(base_path, relative_path)
 
 
 class DatframeApp:
@@ -13,6 +23,11 @@ class DatframeApp:
         self.root.title("datframe - Frame Extractor")
         self.root.geometry("900x700")
         self.root.resizable(True, True)
+
+        # Icono de la ventana (título + taskbar)
+        icon_path = resource_path("logo.ico")
+        if os.path.exists(icon_path):
+            self.root.iconbitmap(icon_path)
 
         # Variables
         self.video_path = None

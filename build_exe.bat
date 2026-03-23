@@ -32,7 +32,7 @@ if exist datframe.spec del datframe.spec
 
 echo.
 echo [3/4] Compilando con PyInstaller...
-python -m PyInstaller --onefile --windowed --name=datframe datframe.py
+python -m PyInstaller --onefile --windowed --name=datframe --icon=logo.ico --add-data "logo.ico;." datframe.py
 
 echo.
 echo [4/4] Verificando resultado...
